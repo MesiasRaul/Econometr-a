@@ -1,0 +1,66 @@
+/*-- scss:defaults --*/
+
+$body-bg: #FFFFFF;
+$body-color: #333333;
+
+$font-family-sans-serif: "Varela Round", Arial, sans-serif;
+
+$presentation-font-size-root: 32px;
+
+$presentation-heading-color: #004899;
+$presentation-heading-font-weight: 600;
+
+$presentation-h1-font-size: 2.0em;
+$presentation-h2-font-size: 1.5em;
+
+$link-color: #008cb7;
+
+/*-- scss:rules --*/
+
+.reveal h2 {
+  border-bottom: 2px solid #00b2e9;
+  padding-bottom: 10px;
+}
+
+.reveal strong {
+  color: #004899;
+}
+
+.reveal .slide-number {
+  color: #706f6f;
+}
+
+.reveal .footer {
+  font-size: 0.5em;
+}
+
+.reveal .concepto {
+  background-color: #F0F7FC;
+  border-left: 5px solid #004899;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.reveal .texto-pequeno {
+  font-size: 0.7em;
+}
+
+.reveal .texto-azul {
+  color: #004899;
+}
+
+.reveal .fuente {
+  font-size: 0.5em;
+  color: #706f6f;
+}
+
+.reveal .slide-logo {
+  position: fixed !important;
+  top: 20px !important;
+  right: 30px !important;
+  bottom: auto !important;
+  left: auto !important;
+  height: 60px !important;
+  max-height: none !important;
+  width: auto !important;
+}
